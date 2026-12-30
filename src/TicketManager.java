@@ -15,6 +15,11 @@ public class TicketManager {
             return;
         }
 
+        if (description == null || description.isBlank()) {
+            System.out.println("Description is required.");
+            return;
+        }
+
         Ticket ticket = new Ticket(nextId, employeeName,
                 description, priority);
 
