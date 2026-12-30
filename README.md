@@ -35,3 +35,8 @@ A Java-based application for managing IT support tickets.
 2. Open the project in IntelliJ IDEA.
 3. Run Main.java.
 4. Select an option from the main menu.
+
+## Ticket Lifecycle
+
+- Open: Newly created support ticket.
+- Closed: Resolved support ticket.
