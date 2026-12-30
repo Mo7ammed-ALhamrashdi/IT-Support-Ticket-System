@@ -46,6 +46,12 @@ public class TicketManager {
                 .count();
     }
 
+    public long getClosedTickets() {
+        return tickets.stream()
+                .filter(t -> "Closed".equals(t.getStatus()))
+                .count();
+    }
+
     public void viewTickets() {
 
         if (tickets.isEmpty()) {
