@@ -17,3 +17,9 @@ A Java-based application for managing IT support tickets.
 - IntelliJ IDEA
 - Object-Oriented Programming
 - Git and GitHub
+
+## Project Structure
+
+- Main.java - User interface
+- Ticket.java - Ticket data model
+- TicketManager.java - Ticket management logic
