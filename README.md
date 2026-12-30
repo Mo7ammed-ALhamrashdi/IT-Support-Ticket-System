@@ -28,3 +28,10 @@ A Java-based application for managing IT support tickets.
 
 - Java JDK 21 or later
 - IntelliJ IDEA or another Java IDE
+
+## How to Run
+
+1. Clone the repository.
+2. Open the project in IntelliJ IDEA.
+3. Run Main.java.
+4. Select an option from the main menu.
