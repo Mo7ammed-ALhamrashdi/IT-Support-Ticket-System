@@ -1,7 +1,7 @@
 public class Ticket {
 
     private final int ticketId;
-    private String employeeName;
+    private final String employeeName;
     private String description;
     private String priority;
     private String status;
