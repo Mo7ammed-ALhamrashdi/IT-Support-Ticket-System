@@ -40,6 +40,12 @@ public class TicketManager {
         return tickets.size();
     }
 
+    public long getOpenTickets() {
+        return tickets.stream()
+                .filter(t -> "Open".equals(t.getStatus()))
+                .count();
+    }
+
     public void viewTickets() {
 
         if (tickets.isEmpty()) {
