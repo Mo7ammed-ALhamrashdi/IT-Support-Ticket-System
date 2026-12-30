@@ -11,7 +11,7 @@ public class Ticket {
                   String description, String priority) {
 
         this.ticketId = ticketId;
-        this.employeeName = employeeName;
+        this.employeeName = employeeName.trim();
         this.description = description;
         this.priority = priority;
         this.status = "Open";
