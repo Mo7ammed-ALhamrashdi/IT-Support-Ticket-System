@@ -52,6 +52,12 @@ public class TicketManager {
                 .count();
     }
 
+    public void displayStatistics() {
+        System.out.println("Total Tickets: " + getTotalTickets());
+        System.out.println("Open Tickets: " + getOpenTickets());
+        System.out.println("Closed Tickets: " + getClosedTickets());
+    }
+
     public void viewTickets() {
 
         if (tickets.isEmpty()) {
