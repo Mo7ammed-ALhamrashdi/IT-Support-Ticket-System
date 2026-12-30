@@ -46,3 +46,12 @@ A Java-based application for managing IT support tickets.
 - Tickets are stored in memory.
 - Data is lost when the application exits.
 - No authentication is implemented.
+
+## Ticket Statistics
+
+Option 7 displays total, open and closed tickets.
+
+## Automated Tests
+
+Run test.bat to execute ticket lifecycle tests.
+
