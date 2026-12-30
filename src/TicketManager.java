@@ -20,6 +20,12 @@ public class TicketManager {
             return;
         }
 
+        if (priority == null ||
+            !priority.trim().matches("(?i)low|medium|high")) {
+            System.out.println("Invalid priority.");
+            return;
+        }
+
         Ticket ticket = new Ticket(nextId, employeeName,
                 description, priority);
 
