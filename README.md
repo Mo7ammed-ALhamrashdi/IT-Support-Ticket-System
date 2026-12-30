@@ -40,3 +40,9 @@ A Java-based application for managing IT support tickets.
 
 - Open: Newly created support ticket.
 - Closed: Resolved support ticket.
+
+## Known Limitations
+
+- Tickets are stored in memory.
+- Data is lost when the application exits.
+- No authentication is implemented.
