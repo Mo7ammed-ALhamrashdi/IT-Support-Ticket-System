@@ -2,3 +2,7 @@
 out/
 *.iml
 *.class
+.vscode/
+target/
+build/
+*.log
