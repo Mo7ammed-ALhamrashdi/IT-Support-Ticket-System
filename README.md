@@ -26,7 +26,7 @@ A Java-based application for managing IT support tickets.
 
 ## Requirements
 
-- Java JDK 21 or later
+- Java JDK 17 or later
 - IntelliJ IDEA or another Java IDE
 
 ## How to Run
