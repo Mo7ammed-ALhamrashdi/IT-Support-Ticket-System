@@ -24,6 +24,13 @@ public class Main {
             System.out.println("================================");
 
             System.out.print("Enter your choice: ");
+            if (!input.hasNextInt()) {
+                System.out.println("Please enter a number.");
+                input.nextLine();
+                choice = -1;
+                continue;
+            }
+
             choice = input.nextInt();
             input.nextLine();
 
