@@ -20,6 +20,7 @@ public class Main {
             System.out.println("4. Update Ticket");
             System.out.println("5. Close Ticket");
             System.out.println("6. Delete Ticket");
+            System.out.println("7. Ticket Statistics");
             System.out.println("0. Exit");
             System.out.println("================================");
 
@@ -93,6 +94,10 @@ public class Main {
                     int deleteId = input.nextInt();
 
                     manager.deleteTicket(deleteId);
+                    break;
+
+                case 7:
+                    manager.displayStatistics();
                     break;
 
                 case 0:
