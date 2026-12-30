@@ -10,3 +10,10 @@ A Java-based application for managing IT support tickets.
 - Update ticket details
 - Close tickets
 - Delete tickets
+
+## Technologies
+
+- Java
+- IntelliJ IDEA
+- Object-Oriented Programming
+- Git and GitHub
