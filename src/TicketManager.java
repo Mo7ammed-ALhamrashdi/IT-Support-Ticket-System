@@ -36,6 +36,10 @@ public class TicketManager {
     }
 
     // View All Tickets
+    public int getTotalTickets() {
+        return tickets.size();
+    }
+
     public void viewTickets() {
 
         if (tickets.isEmpty()) {
