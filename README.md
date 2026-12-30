@@ -23,3 +23,8 @@ A Java-based application for managing IT support tickets.
 - Main.java - User interface
 - Ticket.java - Ticket data model
 - TicketManager.java - Ticket management logic
+
+## Requirements
+
+- Java JDK 21 or later
+- IntelliJ IDEA or another Java IDE
