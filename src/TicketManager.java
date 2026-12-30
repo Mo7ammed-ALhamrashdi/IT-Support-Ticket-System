@@ -10,6 +10,11 @@ public class TicketManager {
                              String description,
                              String priority) {
 
+        if (employeeName == null || employeeName.isBlank()) {
+            System.out.println("Employee name is required.");
+            return;
+        }
+
         Ticket ticket = new Ticket(nextId, employeeName,
                 description, priority);
 
