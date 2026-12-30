@@ -1,0 +1,86 @@
+import java.util.ArrayList;
+
+public class TicketManager {
+
+    private ArrayList<Ticket> tickets = new ArrayList<>();
+    private int nextId = 1;
+
+    // Create Ticket
+    public void createTicket(String employeeName,
+                             String description,
+                             String priority) {
+
+        Ticket ticket = new Ticket(nextId, employeeName,
+                description, priority);
+
+        tickets.add(ticket);
+        nextId++;
+
+        System.out.println("Ticket created successfully!");
+    }
+
+    // View All Tickets
+    public void viewTickets() {
+
+        if (tickets.isEmpty()) {
+            System.out.println("No tickets found.");
+            return;
+        }
+
+        for (Ticket ticket : tickets) {
+            ticket.displayTicket();
+        }
+    }
+
+    // Search Ticket
+    public Ticket searchTicket(int id) {
+
+        for (Ticket ticket : tickets) {
+            if (ticket.getTicketId() == id) {
+                return ticket;
+            }
+        }
+
+        return null;
+    }
+
+    // Update Ticket
+    public void updateTicket(int id, String description,
+                             String priority) {
+
+        Ticket ticket = searchTicket(id);
+
+        if (ticket != null) {
+            ticket.updateTicket(description, priority);
+            System.out.println("Ticket updated successfully!");
+        } else {
+            System.out.println("Ticket not found.");
+        }
+    }
+
+    // Close Ticket
+    public void closeTicket(int id) {
+
+        Ticket ticket = searchTicket(id);
+
+        if (ticket != null) {
+            ticket.closeTicket();
+            System.out.println("Ticket closed successfully!");
+        } else {
+            System.out.println("Ticket not found.");
+        }
+    }
+
+    // Delete Ticket
+    public void deleteTicket(int id) {
+
+        Ticket ticket = searchTicket(id);
+
+        if (ticket != null) {
+            tickets.remove(ticket);
+            System.out.println("Ticket deleted successfully!");
+        } else {
+            System.out.println("Ticket not found.");
+        }
+    }
+}
