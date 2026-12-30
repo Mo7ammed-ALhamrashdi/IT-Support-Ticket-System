@@ -13,7 +13,7 @@ public class Ticket {
         this.ticketId = ticketId;
         this.employeeName = employeeName.trim();
         this.description = description.trim();
-        this.priority = priority;
+        this.priority = priority.trim().toUpperCase(java.util.Locale.ROOT);
         this.status = "Open";
     }
 
@@ -30,7 +30,7 @@ public class Ticket {
     // Update Ticket
     public void updateTicket(String description, String priority) {
         this.description = description.trim();
-        this.priority = priority;
+        this.priority = priority.trim().toUpperCase(java.util.Locale.ROOT);
     }
 
     // Close Ticket
