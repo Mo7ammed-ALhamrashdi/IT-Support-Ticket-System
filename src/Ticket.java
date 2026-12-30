@@ -12,7 +12,7 @@ public class Ticket {
 
         this.ticketId = ticketId;
         this.employeeName = employeeName.trim();
-        this.description = description;
+        this.description = description.trim();
         this.priority = priority;
         this.status = "Open";
     }
@@ -29,7 +29,7 @@ public class Ticket {
 
     // Update Ticket
     public void updateTicket(String description, String priority) {
-        this.description = description;
+        this.description = description.trim();
         this.priority = priority;
     }
 
