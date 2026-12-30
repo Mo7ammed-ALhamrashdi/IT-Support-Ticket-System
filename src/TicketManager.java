@@ -80,6 +80,11 @@ public class TicketManager {
         Ticket ticket = searchTicket(id);
 
         if (ticket != null) {
+            if ("Closed".equals(ticket.getStatus())) {
+                System.out.println("Ticket is already closed.");
+                return;
+            }
+
             ticket.closeTicket();
             System.out.println("Ticket closed successfully!");
         } else {
